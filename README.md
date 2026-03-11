@@ -12,7 +12,7 @@ A Neovim colorscheme ported from [mthierman/Flexoki](https://github.com/mthierma
 **lazy.nvim**
 ```lua
 {
-    "yourusername/flexoki.nvim",
+    "sale87/flexoki.nvim",
     priority = 1000,
     config = function()
         vim.cmd("colorscheme flexoki-dark")
@@ -23,7 +23,7 @@ A Neovim colorscheme ported from [mthierman/Flexoki](https://github.com/mthierma
 **packer.nvim**
 ```lua
 use {
-    "yourusername/flexoki.nvim",
+    "sale87/flexoki.nvim",
     config = function()
         vim.cmd("colorscheme flexoki-dark")
     end,
